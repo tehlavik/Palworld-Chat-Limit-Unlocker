@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\PalworldModDev\ChatLimitUnlock\build\CMakeFiles\d158bf21d59e8e64832f084004f9c76b\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C2C4A5E6-390F-3B27-ABE9-5F7372AF4A53}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

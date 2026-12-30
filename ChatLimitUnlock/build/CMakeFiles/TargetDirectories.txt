@@ -1,0 +1,3 @@
+C:/PalworldModDev/ChatLimitUnlock/build/CMakeFiles/ChatLimitUnlock.dir
+C:/PalworldModDev/ChatLimitUnlock/build/CMakeFiles/ALL_BUILD.dir
+C:/PalworldModDev/ChatLimitUnlock/build/CMakeFiles/ZERO_CHECK.dir

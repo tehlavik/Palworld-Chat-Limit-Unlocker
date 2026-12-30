@@ -1,0 +1,10 @@
+^C:\PALWORLDMODDEV\CHATLIMITUNLOCK\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/PalworldModDev/ChatLimitUnlock -BC:/PalworldModDev/ChatLimitUnlock/build --check-stamp-file C:/PalworldModDev/ChatLimitUnlock/build/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

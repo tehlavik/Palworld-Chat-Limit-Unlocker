@@ -1,0 +1,8 @@
+# ChatLimitUnlock configuration
+# Allowed range: 1..65535. Default: 512.
+ChatLimit=512
+
+# Diagnostics are off by default. Enable only when troubleshooting.
+NativeDiagnostics=false
+ChatDiagnostics=false
+VerboseLogging=false
